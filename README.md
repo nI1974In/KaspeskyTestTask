@@ -31,9 +31,9 @@ Openssl 3.0.13
 Здесь могли быть ваши тесты ≽^•⩊•^≼  
 
 ## Пример запуска сервера, клиента и получения статистики:
-./server --port 8085 --config ../config/config.csv  
+./server --port 8080 --config ../config/config.csv  
 ./stats  
-./client --port 8085 --file ../resources/good/goodFile1.txt  
+./client --port 8080 --file ../resources/good/goodFile1.txt  
 ./stats  
-./client --port 8085 --file ../resources/malicious/maliciousFile1.txt  
+./client --port 8080 --file ../resources/malicious/maliciousFile1.txt  
 ./stats  
